@@ -87,7 +87,7 @@ export default function App() {
     if (!Capacitor.isNativePlatform()) return;
     void StatusBar.setOverlaysWebView({ overlay: false });
     void StatusBar.setBackgroundColor({ color: theme === 'dark' ? '#0B0C0F' : '#F3ECE7' });
-    void StatusBar.setStyle({ style: theme === 'dark' ? StatusBarStyle.Dark : StatusBarStyle.Light });
+    void StatusBar.setStyle({ style: theme === 'dark' ? StatusBarStyle.Light : StatusBarStyle.Dark });
   }, [theme]);
 
   // Sync light/dark theme class on <html>
