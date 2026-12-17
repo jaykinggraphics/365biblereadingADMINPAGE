@@ -32,7 +32,12 @@
     -moz-osx-font-smoothing: grayscale;
   }
 
+  html, body, #root {
+    min-height: 100%;
+  }
+
   body {
+    margin: 0;
     background-color: var(--bg-canvas);
     color: var(--text-primary);
     transition: background-color 180ms ease, color 180ms ease;
