@@ -49,6 +49,9 @@ jobs:
       - name: Sync Admin app into Android
         run: npx cap sync android
 
+      - name: Apply official 365 Daily Word app icon
+        run: node scripts/generate-android-icons.mjs
+
       - name: Build debug APK
         working-directory: android
         run: |
