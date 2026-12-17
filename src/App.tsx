@@ -13,6 +13,7 @@ import {
   ToastNotice,
 } from './types/admin';
 import { Sidebar } from './components/layout/Sidebar';
+import { MobileAdminNav } from './components/layout/MobileAdminNav';
 import { TopBar } from './components/layout/TopBar';
 import { ToastNoticeBar } from './components/ui/ToastNotice';
 import { ConfirmModal } from './components/ui/ConfirmModal';
@@ -355,7 +356,7 @@ export default function App() {
       />
 
       <div className="flex min-w-0 flex-1 flex-col overflow-x-hidden">
-        <main className="mx-auto w-full max-w-[1320px] flex-1 px-3.5 py-4 sm:px-6 sm:py-6 lg:px-8">
+        <main className="mx-auto w-full max-w-[1320px] flex-1 px-3.5 py-4 pb-24 sm:px-6 sm:py-6 sm:pb-6 lg:px-8">
           <TopBar
             activePage={activePage}
             theme={theme}
@@ -510,6 +511,12 @@ export default function App() {
           )}
         </main>
       </div>
+
+      <MobileAdminNav
+        activePage={activePage}
+        onNavigate={handleNavigate}
+        onOpenMenu={() => setMobileMenuOpen(true)}
+      />
 
       <StudyPreviewModal
         open={studyPreview.open}
