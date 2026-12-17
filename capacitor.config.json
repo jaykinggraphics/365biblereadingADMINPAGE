@@ -1,0 +1,12 @@
+{
+  "appId": "com.dailyword365.admin",
+  "appName": "365 Daily Word Admin",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#faf6ee",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
